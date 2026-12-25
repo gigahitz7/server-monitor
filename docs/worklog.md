@@ -175,6 +175,17 @@ learner$ sudo tail -n 1 /var/log/agent-app/monitor.log
 
 부하를 주는 동안만 CPU 경고가 나오고, 끝나면 사라집니다. 앱이 살아 있으므로 종료 코드는 둘 다 0입니다.
 
+### 네 상태의 실행 화면
+
+위 3-1~3-4의 출력 원문을 터미널 모양 그림으로 옮긴 것입니다. 글자는 원문 그대로입니다.
+
+| 상태 | 실행 화면 | 확인할 곳 |
+|---|---|---|
+| 정상 | ![정상](screens/1-normal.svg) | 종료 코드 0, `monitor.log`에 한 줄 |
+| 앱이 멈춤 | ![앱이 멈춤](screens/2-app-stopped.svg) | `[ERROR] process`, 종료 코드 1, 줄 수 그대로 |
+| 방화벽이 꺼짐 | ![방화벽이 꺼짐](screens/3-firewall-off.svg) | `[WARNING] firewall`, 종료 코드 0 |
+| CPU 부하 | ![CPU 부하](screens/4-cpu-load.svg) | `CPU 사용률 100.0%`, 종료 코드 0 |
+
 ### 정리
 
 | 상태 | 콘솔 | 종료 코드 | monitor.log | monitor-warn.log |

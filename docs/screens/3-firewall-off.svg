@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="724" height="380" viewBox="0 0 724 380" font-family="D2Coding,Menlo,Consolas,monospace" font-size="13">
+<title>방화벽이 꺼짐 상태의 점검 화면</title>
+<rect width="100%" height="100%" rx="8" fill="#10151c"/>
+<text x="20" y="26" fill="#8b98a8">agent-server: 방화벽이 꺼짐</text>
+<text x="20" y="56" fill="#7ee0a1" xml:space="preserve">learner$ sudo ufw disable</text>
+<text x="20" y="76" fill="#e6edf3" xml:space="preserve">Firewall stopped and disabled on system startup</text>
+<text x="20" y="96" fill="#7ee0a1" xml:space="preserve">learner$ sudo -u agent-admin $AGENT_HOME/bin/monitor.sh; echo &quot;종료 코드 $?&quot;</text>
+<text x="20" y="116" fill="#ffd479" xml:space="preserve">[WARNING] firewall: 방화벽이 꺼져 있거나 상태를 확인할 수 없습니다</text>
+<text x="20" y="136" fill="#ffd479" xml:space="preserve">[WARNING] 메모리 사용률 13.5% (기준 10%)</text>
+<text x="20" y="156" fill="#e6edf3" xml:space="preserve">종료 코드 0</text>
+<text x="20" y="176" fill="#7ee0a1" xml:space="preserve">learner$ sudo tail -n 1 /var/log/agent-app/monitor.log</text>
+<text x="20" y="196" fill="#e6edf3" xml:space="preserve">[2026-12-25 17:08:45] PID:553 CPU:15.2% MEM:13.5% DISK_USED:24%</text>
+<text x="20" y="216" fill="#7ee0a1" xml:space="preserve">learner$ sudo grep firewall /var/log/agent-app/monitor-warn.log</text>
+<text x="20" y="236" fill="#ffd479" xml:space="preserve">[2026-12-25 17:08:44] [WARNING] firewall: 방화벽이 꺼져 있거나 상태를 확인할 수 없습니다</text>
+<text x="20" y="256" fill="#7ee0a1" xml:space="preserve">learner$ sudo ufw --force enable</text>
+<text x="20" y="276" fill="#e6edf3" xml:space="preserve">Firewall is active and enabled on system startup</text>
+<text x="20" y="296" fill="#7ee0a1" xml:space="preserve">learner$ sudo -u agent-admin $AGENT_HOME/bin/monitor.sh; echo &quot;종료 코드 $?&quot;</text>
+<text x="20" y="316" fill="#ffd479" xml:space="preserve">[WARNING] CPU 사용률 20.8% (기준 20%)</text>
+<text x="20" y="336" fill="#ffd479" xml:space="preserve">[WARNING] 메모리 사용률 13.6% (기준 10%)</text>
+<text x="20" y="356" fill="#e6edf3" xml:space="preserve">종료 코드 0</text>
+</svg>
